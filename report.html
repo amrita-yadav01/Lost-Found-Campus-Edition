@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Report Item</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js"></script>
+</head>
+<body>
+
+<header>
+    <h2>Report Lost / Found Item</h2>
+</header>
+
+<form action="insert.php" method="POST" onsubmit="return validateForm()">
+
+<label>Item Type</label>
+<select name="item_type" id="item_type">
+    <option value="">-- Select --</option>
+    <option value="Lost">Lost</option>
+    <option value="Found">Found</option>
+</select>
+
+<label>Item Name</label>
+<input type="text" name="item_name" id="item_name">
+
+<label>Category</label>
+<input type="text" name="category">
+
+<label>Location</label>
+<input type="text" name="location">
+
+<label>Date</label>
+<input type="date" name="item_date" id="item_date">
+
+<label>Contact Number</label>
+<input type="number" name="contact" id="contact">
+
+<label>Email</label>
+<input type="email" name="email" id="email">
+
+<label>Description</label>
+<textarea name="description"></textarea>
+
+<button type="submit">Submit Item</button>
+
+</form>
+
+</body>
+</html>
